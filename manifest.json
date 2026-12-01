@@ -1,8 +1,8 @@
 {
-  "version": "1.3.6",
-  "url": "https://github.com/javeshkhan0/nerd-voice-updates/releases/download/v1.3.6/NerdVoice_Setup.exe",
-  "sha256": "d9ba20ca6d7358559e17308b1016826196b3522b277460b74e2dd66d4c35c6b6",
-  "size": 49715306,
-  "notes": "Fixes voice clones failing to generate (no longer needs paid transcription \u2014 Fish clones from the audio alone).",
-  "signature": "f5453bce6df9e05d321884920cc9097a25db5dbd2739688d2e690f158698932dc14be0ad958aaf11a2d314a541bd37302a17bf2849d5a6dfcd7e237c3a033d06"
+  "version": "1.3.7",
+  "url": "https://github.com/javeshkhan0/nerd-voice-updates/releases/download/v1.3.7/NerdVoice_Setup.exe",
+  "sha256": "4db9ec9fce4d6a29623095ca9969e45e7744b104f4a090bf167e5c69a6f90f5e",
+  "size": 49797557,
+  "notes": "Important: fixes the app asking for a new license key after Windows updates (machine ID is now permanent). After this update each user re-activates once with a fresh key, then it never changes again.",
+  "signature": "3dc6529d008e1c80029255608809322c725cc362315e3fd63831811a1dc60f23a9def96ec0fa6b65b87e2f2e3ec067e5251e5bb6cd3671a1ecb77c614841d901"
 }
